@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MediCare Companion – Peace of mind for your parents’ medicines</title>
+<meta name="description" content="Set up your parents’ medicine reminders in Pakistan from abroad, and get an alert if a dose isn’t confirmed. Urdu and English. Free for your parents.">
+<style>
+:root{--bg:#f7faf9;--surface:#ffffff;--text:#16302b;--muted:#506863;--accent:#0f766e;--accent-text:#ffffff;--line:#d6e4e1;--warn:#fff4d6;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1917;--surface:#162623;--text:#e6f2ef;--muted:#9fb8b3;--accent:#2dd4bf;--accent-text:#06231f;--line:#27403b;--warn:#3a3217}}
+:root[data-theme="dark"]{--bg:#0e1917;--surface:#162623;--text:#e6f2ef;--muted:#9fb8b3;--accent:#2dd4bf;--accent-text:#06231f;--line:#27403b;--warn:#3a3217}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:28px 20px}
+h1{font-size:clamp(28px,6vw,42px);line-height:1.15;margin:12px 0}
+h2{font-size:24px;margin:40px 0 12px}
+.ur{font-family:"Noto Nastaliq Urdu","Jameel Noori Nastaleeq",serif;direction:rtl;font-size:22px;color:var(--accent);margin:0}
+.lead{color:var(--muted);font-size:19px}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-text);padding:14px 24px;border-radius:12px;font-weight:700;text-decoration:none;margin-top:12px;border:0;font-size:17px;cursor:pointer;font-family:inherit}
+.btn.ghost{background:transparent;color:var(--accent);border:2px solid var(--accent);margin-left:6px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px}
+.card b{display:block;margin-bottom:4px}
+.step{font-weight:800;color:var(--accent);font-size:22px}
+.note{background:var(--warn);border-radius:12px;padding:14px 16px;font-size:15px}
+.price{font-size:28px;font-weight:800}
+.old{text-decoration:line-through;color:var(--muted);font-weight:400;font-size:18px;margin-left:8px}
+small,footer{color:var(--muted);font-size:14px}
+dialog{border:1px solid var(--line);border-radius:16px;padding:24px;max-width:440px;width:calc(100% - 32px);background:var(--surface);color:var(--text)}
+dialog::backdrop{background:rgba(0,0,0,.5)}
+dialog h3{margin:0 0 8px;font-size:22px}
+.close{background:none;border:0;color:var(--muted);font-size:15px;cursor:pointer;margin-top:12px;font-family:inherit;text-decoration:underline}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="ur">آپ کے والدین کی دوا، آپ کی نظر میں</p>
+  <h1>Know your parents took their medicine, from anywhere in the world.</h1>
+  <p class="lead">Set up your parents’ medicine reminders in Pakistan from abroad. If a dose isn’t confirmed on time, you get an alert. Urdu and English. Free for your parents.</p>
+  <button class="btn" data-reserve>Reserve founding price</button>
+  <a class="btn ghost" href="#" data-join>Just keep me updated</a>
+  <p><small>Coming soon. No payment today.</small></p>
+
+  <h2>How it works</h2>
+  <div class="grid">
+    <div class="card"><span class="step">1</span><b>You set it up</b>Add your parent’s medicines from abroad, with a photo of each strip or pen.</div>
+    <div class="card"><span class="step">2</span><b>They get a loud reminder</b>Big buttons, Urdu or English. They tap “Taken”, or a relative does it for them.</div>
+    <div class="card"><span class="step">3</span><b>You stay informed</b>If a dose isn’t confirmed in time, you and a local relative get an alert.</div>
+  </div>
+
+  <h2>What you get</h2>
+  <div class="grid">
+    <div class="card"><b>Remote setup and alarms</b>Designed for phones that often block reminders (Infinix, Tecno, Vivo, Oppo, Xiaomi), with a step-by-step setup guide.</div>
+    <div class="card"><b>Not-confirmed alerts</b>You and one relative in Pakistan are notified if a dose isn’t marked as taken.</div>
+    <div class="card"><b>Family medical vault</b>Reports and prescriptions available offline, plus a one-tap PDF for the doctor.</div>
+    <div class="card"><b>Refill alerts</b>A warning a few days before medicine runs out.</div>
+  </div>
+
+  <h2>Founding price</h2>
+  <div class="card">
+    <span class="price">$19.99 for the first year</span><span class="old">$29.99</span><br>
+    <small>For the first 100 families only. Paid by you, the family member abroad. The app is always free for your parents. No payment today: you only pay if you choose to when the app launches.</small><br>
+    <button class="btn" data-reserve>Reserve founding price</button>
+  </div>
+
+  <h2>Who’s building this</h2>
+  <div class="card">
+    I’m Muhammad Ahmed, a software developer in Lahore. Many families like ours worry about medicines from thousands of miles away, so I’m building this with them. Your parents’ health details will be stored encrypted, never sold, and you can delete them at any time.
+  </div>
+
+  <h2 id="join">Help shape it</h2>
+  <p>Do you manage a parent’s medicine from abroad? I’d love a 15-minute call to hear how you do it today. You can say yes in the short form.</p>
+  <a class="btn" href="#" data-join>Join the waitlist</a>
+  <p><small>Opens a short form (about 1 minute).</small></p>
+
+  <p class="note">MediCare Companion is not a medical device and does not diagnose, treat, cure, or prevent any medical condition. It does not replace your doctor’s advice.</p>
+  <footer>© 2026 MediCare Companion. Pre-launch. Your details are used only to contact you about early access, and you can ask us to delete them anytime.</footer>
+</div>
+
+<dialog id="reserveBox">
+  <h3>Thank you, you’re early!</h3>
+  <p>MediCare Companion isn’t live yet. Leave your email and we’ll hold the founding price of <b>$19.99 for the first year</b> for you.</p>
+  <p><small>No payment now. You only decide when the app launches.</small></p>
+  <a class="btn" href="#" data-join data-source="reserve">Save my founding price</a><br>
+  <button class="close" id="closeBox">Not now</button>
+</dialog>
+
+<script>
+// ===== Settings: fill these in =====
+// 1. Your Google Form link (the "Send" > link option)
+var FORM_URL = "";
+// 2. Your GoatCounter code, e.g. "medicare" if your dashboard is medicare.goatcounter.com
+var GOATCOUNTER_CODE = "";
+// ===================================
+
+// Load the visitor counter (counts page visits automatically)
+if (GOATCOUNTER_CODE) {
+  var s = document.createElement("script");
+  s.async = true;
+  s.src = "https://gc.zgo.at/count.js";
+  s.setAttribute("data-goatcounter", "https://" + GOATCOUNTER_CODE + ".goatcounter.com/count");
+  document.head.appendChild(s);
+}
+
+// Count a button click as an "event" in GoatCounter
+function track(name) {
+  if (window.goatcounter && window.goatcounter.count) {
+    window.goatcounter.count({ path: name, title: name, event: true });
+  }
+}
+
+var box = document.getElementById("reserveBox");
+
+// "Reserve" buttons: count the click, then show the honest "not live yet" box
+document.querySelectorAll("[data-reserve]").forEach(function (b) {
+  b.addEventListener("click", function () {
+    track("reserve-click");
+    box.showModal();
+  });
+});
+
+document.getElementById("closeBox").addEventListener("click", function () {
+  box.close();
+});
+
+// Links that open the form: count which button was used
+document.querySelectorAll("[data-join]").forEach(function (a) {
+  if (FORM_URL) { a.href = FORM_URL; a.target = "_blank"; a.rel = "noopener"; }
+  a.addEventListener("click", function (e) {
+    track(a.dataset.source === "reserve" ? "form-open-after-reserve" : "join-click");
+    if (!FORM_URL) { e.preventDefault(); alert("Form link not set yet (FORM_URL)."); }
+  });
+});
+</script>
+</body>
+</html>
